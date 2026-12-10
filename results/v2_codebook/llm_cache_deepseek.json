@@ -1,0 +1,688 @@
+{
+ "R01": {
+  "sectors": [
+   "water"
+  ],
+  "figures": [
+   {
+    "value": 3,
+    "unit": "boreholes",
+    "what": "boreholes rehabilitated",
+    "location": "District A",
+    "period": "October 2026",
+    "quote": "3 boreholes"
+   },
+   {
+    "value": 4200,
+    "unit": "people",
+    "what": "people with restored water supply",
+    "location": "District A",
+    "period": "October 2026",
+    "quote": "about 4,200 people"
+   }
+  ]
+ },
+ "R02": {
+  "sectors": [
+   "health"
+  ],
+  "figures": [
+   {
+    "value": 1150,
+    "unit": "consultations",
+    "what": "consultations",
+    "location": "District B",
+    "period": "October 2026",
+    "quote": "1,150 consultations in October 2026"
+   }
+  ]
+ },
+ "R03": {
+  "sectors": [
+   "food"
+  ],
+  "figures": [
+   {
+    "value": 860,
+    "unit": "households",
+    "what": "households receiving food parcels",
+    "location": "District C",
+    "period": "October 2026",
+    "quote": "860 households"
+   },
+   {
+    "value": 1,
+    "unit": "month",
+    "what": "duration covered by each food parcel",
+    "location": "District C",
+    "period": "October 2026",
+    "quote": "one month"
+   }
+  ]
+ },
+ "R04": {
+  "sectors": [
+   "protection"
+  ],
+  "figures": [
+   {
+    "value": 37,
+    "unit": "detainees",
+    "what": "private interviews with detainees",
+    "location": "central detention facility in District A",
+    "period": "12 October 2026",
+    "quote": "37 detainees"
+   }
+  ]
+ },
+ "R05": {
+  "sectors": [
+   "water",
+   "health"
+  ],
+  "figures": [
+   {
+    "value": 120000,
+    "unit": "litres",
+    "what": "water supplied",
+    "location": "District B hospital",
+    "period": "October 2026",
+    "quote": "120,000 litres in October 2026"
+   }
+  ]
+ },
+ "R06": {
+  "sectors": [
+   "shelter"
+  ],
+  "figures": [
+   {
+    "value": 540,
+    "unit": "families",
+    "what": "families received tarpaulins, ropes and blankets",
+    "location": "District D",
+    "period": "October 2026",
+    "quote": "540 families in District D received tarpaulins, ropes and blankets in October 2026"
+   }
+  ]
+ },
+ "R07": {
+  "sectors": [
+   "food"
+  ],
+  "figures": [
+   {
+    "value": 80,
+    "unit": "USD",
+    "what": "cash transfers",
+    "location": "District E",
+    "period": "October 2026",
+    "quote": "80 USD"
+   },
+   {
+    "value": 1320,
+    "unit": "households",
+    "what": "households receiving cash transfers",
+    "location": "District E",
+    "period": "October 2026",
+    "quote": "1,320 households"
+   }
+  ]
+ },
+ "R08": {
+  "sectors": [
+   "protection"
+  ],
+  "figures": [
+   {
+    "value": 64,
+    "unit": "tracing requests",
+    "what": "tracing requests from families looking for missing relatives",
+    "location": "District F",
+    "period": "not stated",
+    "quote": "registered 64 tracing requests from families looking for missing relatives in District F"
+   }
+  ]
+ },
+ "R09": {
+  "sectors": [
+   "health"
+  ],
+  "figures": [
+   {
+    "value": 210,
+    "unit": "patients",
+    "what": "weapon-wounded patients treated at the surgical unit",
+    "location": "District C",
+    "period": "October 2026",
+    "quote": "210 weapon-wounded patients were treated at the surgical unit we support in District C"
+   }
+  ]
+ },
+ "R10": {
+  "sectors": [
+   "water"
+  ],
+  "figures": [
+   {
+    "value": 2000,
+    "unit": "people",
+    "what": "displaced people reached with hygiene kits and jerrycans",
+    "location": "District D",
+    "period": "October 2026",
+    "quote": "2,000 displaced people"
+   }
+  ]
+ },
+ "R11": {
+  "sectors": [
+   "health",
+   "food"
+  ],
+  "figures": [
+   {
+    "value": 1480,
+    "unit": "children under five",
+    "what": "screened for malnutrition",
+    "location": "District E",
+    "period": "not stated",
+    "quote": "1,480 children under five"
+   },
+   {
+    "value": 96,
+    "unit": "children",
+    "what": "referred for treatment",
+    "location": "District E",
+    "period": "not stated",
+    "quote": "96 were referred for treatment"
+   }
+  ]
+ },
+ "R12": {
+  "sectors": [
+   "water",
+   "shelter"
+  ],
+  "figures": [
+   {
+    "value": 45,
+    "unit": "shelters",
+    "what": "emergency shelters",
+    "location": "camp in District F",
+    "period": "October 2026",
+    "quote": "45 emergency shelters"
+   },
+   {
+    "value": 30,
+    "unit": "latrines",
+    "what": "latrines",
+    "location": "camp in District F",
+    "period": "October 2026",
+    "quote": "30 latrines"
+   }
+  ]
+ },
+ "R13": {
+  "sectors": [
+   "protection"
+  ],
+  "figures": [
+   {
+    "value": 2,
+    "unit": "Red Cross messages",
+    "what": "Red Cross messages exchanged between a detainee and his family",
+    "location": "",
+    "period": "October 2026",
+    "quote": "Two Red Cross messages were exchanged between a detainee and his family"
+   },
+   {
+    "value": 18,
+    "unit": "detainees",
+    "what": "detainees received family visits facilitated by our team",
+    "location": "",
+    "period": "October 2026",
+    "quote": "18 detainees received family visits facilitated by our team in October 2026"
+   }
+  ]
+ },
+ "R14": {
+  "sectors": [
+   "food"
+  ],
+  "figures": [
+   {
+    "value": 700,
+    "unit": "farming households",
+    "what": "Seeds and tools provided",
+    "location": "District A",
+    "period": "ahead of the planting season",
+    "quote": "700 farming households"
+   }
+  ]
+ },
+ "R15": {
+  "sectors": [
+   "health"
+  ],
+  "figures": []
+ },
+ "R16": {
+  "sectors": [
+   "water"
+  ],
+  "figures": [
+   {
+    "value": 15000,
+    "unit": "residents",
+    "what": "residents served by the pumping station",
+    "location": "District C",
+    "period": "not stated",
+    "quote": "15,000 residents of District C"
+   }
+  ]
+ },
+ "R17": {
+  "sectors": [
+   "health",
+   "protection"
+  ],
+  "figures": [
+   {
+    "value": 85,
+    "unit": "people",
+    "what": "relatives of missing persons receiving psychosocial support sessions",
+    "location": "District D",
+    "period": "not stated",
+    "quote": "85 relatives of missing persons"
+   }
+  ]
+ },
+ "R18": {
+  "sectors": [
+   "food"
+  ],
+  "figures": [
+   {
+    "value": 400,
+    "unit": "households",
+    "what": "received vouchers for local markets",
+    "location": "District F",
+    "period": "this month",
+    "quote": "400 households received vouchers for local markets"
+   }
+  ]
+ },
+ "R19": {
+  "sectors": [
+   "shelter"
+  ],
+  "figures": [
+   {
+    "value": 120,
+    "unit": "houses",
+    "what": "houses repaired",
+    "location": "District E",
+    "period": "not stated",
+    "quote": "120 houses"
+   },
+   {
+    "value": 600,
+    "unit": "people",
+    "what": "people benefiting",
+    "location": "District E",
+    "period": "not stated",
+    "quote": "about 600 people"
+   }
+  ]
+ },
+ "R20": {
+  "sectors": [
+   "water"
+  ],
+  "figures": [
+   {
+    "value": 25,
+    "unit": "water points",
+    "what": "water points tested",
+    "location": "District A",
+    "period": "not stated",
+    "quote": "25 water points"
+   },
+   {
+    "value": 4,
+    "unit": "water points",
+    "what": "water points where E. coli was found",
+    "location": "District A",
+    "period": "not stated",
+    "quote": "E. coli at 4 of them"
+   }
+  ]
+ },
+ "R21": {
+  "sectors": [
+   "water"
+  ],
+  "figures": [
+   {
+    "value": 2,
+    "unit": "forages",
+    "what": "forages réhabilités",
+    "location": "district B",
+    "period": "octobre 2026",
+    "quote": "2 forages"
+   },
+   {
+    "value": 3100,
+    "unit": "personnes",
+    "what": "personnes ayant retrouvé l'accès à l'eau",
+    "location": "district B",
+    "period": "octobre 2026",
+    "quote": "environ 3 100 personnes"
+   }
+  ]
+ },
+ "R22": {
+  "sectors": [
+   "health"
+  ],
+  "figures": [
+   {
+    "value": 980,
+    "unit": "consultations",
+    "what": "consultations",
+    "location": "district C",
+    "period": "octobre 2026",
+    "quote": "980 consultations"
+   }
+  ]
+ },
+ "R23": {
+  "sectors": [
+   "food"
+  ],
+  "figures": [
+   {
+    "value": 1050,
+    "unit": "ménages",
+    "what": "colis alimentaires distribués",
+    "location": "district D",
+    "period": "octobre 2026",
+    "quote": "1 050 ménages"
+   }
+  ]
+ },
+ "R24": {
+  "sectors": [
+   "protection"
+  ],
+  "figures": [
+   {
+    "value": 52,
+    "unit": "détenus",
+    "what": "détenus",
+    "location": "prison du district E",
+    "period": "",
+    "quote": "52 détenus"
+   }
+  ]
+ },
+ "R25": {
+  "sectors": [
+   "shelter"
+  ],
+  "figures": [
+   {
+    "value": 310,
+    "unit": "familles",
+    "what": "familles ayant reçu des bâches, des couvertures et des kits de cuisine",
+    "location": "district F",
+    "period": "",
+    "quote": "310 familles du district F ont reçu des bâches, des couvertures et des kits de cuisine"
+   }
+  ]
+ },
+ "R26": {
+  "sectors": [
+   "health"
+  ],
+  "figures": [
+   {
+    "value": 145,
+    "unit": "blessés",
+    "what": "blessés par arme pris en charge",
+    "location": "district A",
+    "period": "octobre 2026",
+    "quote": "145 blessés par arme en octobre 2026"
+   }
+  ]
+ },
+ "R27": {
+  "sectors": [
+   "food"
+  ],
+  "figures": [
+   {
+    "value": 890,
+    "unit": "ménages",
+    "what": "ménages vulnérables ayant reçu des transferts monétaires",
+    "location": "district B",
+    "period": "",
+    "quote": "890 ménages vulnérables"
+   }
+  ]
+ },
+ "R28": {
+  "sectors": [
+   "protection"
+  ],
+  "figures": [
+   {
+    "value": 73,
+    "unit": "demandes",
+    "what": "recherche de proches disparus",
+    "location": "district C",
+    "period": null,
+    "quote": "73 demandes de recherche de proches disparus dans le district C"
+   }
+  ]
+ },
+ "R29": {
+  "sectors": [
+   "water",
+   "health"
+  ],
+  "figures": [
+   {
+    "value": 95000,
+    "unit": "litres",
+    "what": "eau",
+    "location": "centre de santé du district D",
+    "period": "",
+    "quote": "95 000 litres d'eau"
+   }
+  ]
+ },
+ "R30": {
+  "sectors": [
+   "water"
+  ],
+  "figures": [
+   {
+    "value": 1800,
+    "unit": "persons",
+    "what": "displaced people",
+    "location": "district E",
+    "period": "not stated",
+    "quote": "1 800 personnes déplacées"
+   }
+  ]
+ },
+ "R31": {
+  "sectors": [
+   "health",
+   "food"
+  ],
+  "figures": [
+   {
+    "value": 1260,
+    "unit": "enfants",
+    "what": "dépistés pour la malnutrition",
+    "location": "district F",
+    "period": null,
+    "quote": "1 260 enfants de moins de cinq ans ont été dépistés pour la malnutrition"
+   },
+   {
+    "value": 81,
+    "unit": "enfants",
+    "what": "orientés vers un traitement",
+    "location": "district F",
+    "period": null,
+    "quote": "81 ont été orientés vers un traitement"
+   }
+  ]
+ },
+ "R32": {
+  "sectors": [
+   "protection"
+  ],
+  "figures": [
+   {
+    "value": 12,
+    "unit": "messages",
+    "what": "messages Croix-Rouge échangés entre des détenus et leurs familles",
+    "location": "",
+    "period": "octobre 2026",
+    "quote": "Douze messages Croix-Rouge"
+   }
+  ]
+ },
+ "R33": {
+  "sectors": [
+   "shelter",
+   "water"
+  ],
+  "figures": [
+   {
+    "value": 60,
+    "unit": "abris",
+    "what": "abris d'urgence construits",
+    "location": "camp du district A",
+    "period": null,
+    "quote": "60 abris d'urgence"
+   },
+   {
+    "value": 40,
+    "unit": "latrines",
+    "what": "latrines construites",
+    "location": "camp du district A",
+    "period": null,
+    "quote": "40 latrines"
+   }
+  ]
+ },
+ "R34": {
+  "sectors": [
+   "health"
+  ],
+  "figures": []
+ },
+ "R35": {
+  "sectors": [
+   "food"
+  ],
+  "figures": [
+   {
+    "value": 520,
+    "unit": "ménages agricoles",
+    "what": "ménages agricoles ayant reçu des semences et des outils",
+    "location": "district C",
+    "period": "avant la saison des semis",
+    "quote": "520 ménages agricoles"
+   }
+  ]
+ },
+ "R36": {
+  "sectors": [
+   "water"
+  ],
+  "figures": [
+   {
+    "value": 22000,
+    "unit": "habitants",
+    "what": "personnes alimentées par la station de pompage",
+    "location": "district D",
+    "period": null,
+    "quote": "22 000 habitants"
+   }
+  ]
+ },
+ "R37": {
+  "sectors": [
+   "health",
+   "protection"
+  ],
+  "figures": [
+   {
+    "value": 64,
+    "unit": "proches",
+    "what": "proches de personnes disparues ayant bénéficié de séances de soutien psychosocial",
+    "location": "district E",
+    "period": "",
+    "quote": "64 proches de personnes disparues"
+   }
+  ]
+ },
+ "R38": {
+  "sectors": [
+   "shelter"
+  ],
+  "figures": [
+   {
+    "value": 95,
+    "unit": "maisons",
+    "what": "maisons endommagées réparées",
+    "location": "district F",
+    "period": "",
+    "quote": "95 maisons endommagées"
+   }
+  ]
+ },
+ "R39": {
+  "sectors": [
+   "water"
+  ],
+  "figures": [
+   {
+    "value": 18,
+    "unit": "points d'eau",
+    "what": "analyses de la qualité de l'eau effectuées",
+    "location": "district A",
+    "period": "",
+    "quote": "18 points d'eau du district A"
+   },
+   {
+    "value": 3,
+    "unit": "points d'eau",
+    "what": "présentaient une contamination",
+    "location": "district A",
+    "period": "",
+    "quote": "3 présentaient une contamination"
+   }
+  ]
+ },
+ "R40": {
+  "sectors": [
+   "food"
+  ],
+  "figures": [
+   {
+    "value": 610,
+    "unit": "ménages",
+    "what": "bons d'achat remis",
+    "location": "district B",
+    "period": "",
+    "quote": "610 ménages du district B"
+   }
+  ]
+ }
+}
