@@ -1,10 +1,6 @@
 # Field report triage: a small prototype with an LLM API and embeddings
 
-*Built in Dec.10 2026 by Yuezhang Yao, with help from an AI coding assistant. I ran every step myself and can walk through each one.*
-
 ## Why I built this
-
-In my interview I was asked about hands-on experience with APIs and embeddings. I hadn't used them hands-on before, so I wanted to demonstrate them properly. I turned my answer to case-study Q1 (using AI to help with field reports) into a small working prototype.
 
 **Question:** a team receives about 300 field reports a month in English and French. Can we tag each report by sector and flag reports whose figures don't match the monitoring system, safely and reliably?
 
